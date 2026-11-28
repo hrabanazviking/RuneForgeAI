@@ -10,6 +10,10 @@
 
 ---
 
+![FB_IMG_1795852795879.jpg](FB_IMG_1795852795879.jpg)
+
+---
+
 **Interviewer:** What was your original motivation for founding an independent artificial intelligence research and software development organization?
 
 **Volmarr:** I wanted to play a Viking.

@@ -220,7 +220,9 @@
 
 ![file_00000000e104822fa9c616249b2e90cd.png](file_00000000e104822fa9c616249b2e90cd.png)
 
-RuneForgeAI was founded in Dec-26-2025. It's been a rather busy year!
+---
+
+> RuneForgeAI was founded in Dec-26-2025. It's been a rather busy year!
 
 ---
 

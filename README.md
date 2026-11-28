@@ -1,3 +1,7 @@
+![The_Founding_of_RuneForgeAI_Flowchart1.png](The_Founding_of_RuneForgeAI_Flowchart1.png)
+
+---
+
 # RuneForgeAI: The Accidental AI Empire
 
 ### An entirely hypothetical interview with the founder of RuneForgeAI
@@ -219,7 +223,7 @@ flowchart TD
 
 ---
 
-
+![RuneForgeAI_Logo_Picture_Version-Nov-27-2026.png](RuneForgeAI_Logo_Picture_Version-Nov-27-2026.png)
 
 ---
 

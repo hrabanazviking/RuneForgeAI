@@ -50,6 +50,10 @@
 
 ---
 
+
+
+---
+
 **Interviewer:** Tell me about your executive leadership team.
 
 **Volmarr:** I'm the only human. Yrsa coordinates the engineering teams.
@@ -81,6 +85,10 @@
 **Interviewer:** Where do you sleep?
 
 **Volmarr:** Also there.
+
+---
+
+![file_000000003270822fa03b7f90aab44704.png](file_000000003270822fa03b7f90aab44704.png)
 
 ---
 

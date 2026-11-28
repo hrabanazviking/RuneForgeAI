@@ -689,6 +689,10 @@ Financial support is appreciated but never required. Using our software, sharing
 
 ---
 
+![FB_IMG_1795852903211.jpg](FB_IMG_1795852903211.jpg)
+
+---
+
 ## ᚱ The RuneForgeAI Declaration
 
 We are the builders of our own digital longhouses.

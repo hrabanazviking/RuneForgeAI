@@ -194,6 +194,10 @@
 
 ---
 
+![RuneForgeAI_Marketing_Strategy.png](RuneForgeAI_Marketing_Strategy.png)
+
+---
+
 **Interviewer:** What would you say is the most remarkable accomplishment of RuneForgeAI?
 
 **Volmarr:** Probably that everything somehow fits together.

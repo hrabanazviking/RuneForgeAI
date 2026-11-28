@@ -200,6 +200,10 @@
 
 ---
 
+![file_00000000e3cc822f9e3c5ac76cc99c07.png](file_00000000e3cc822f9e3c5ac76cc99c07.png)
+
+---
+
 **Interviewer:** One final question. After everything you've accomplished, what happened to the original Viking tabletop roleplaying game?
 
 **Volmarr:** It worked! It produced some really interesting adventures.
@@ -370,6 +374,12 @@ Our [Micro-Reality framework](https://github.com/hrabanazviking/Micro-Reality) e
 Our [Metaphysical Theory of Mind for AI](https://github.com/hrabanazviking/Metaphysical-Theory-of-Mind-for-AI) explores how artificial intelligence can better understand subjective experience, spiritual perspectives, imagination, potential realities, and the distinction between what is presently manifest and what is being explored conceptually.
 
 We value intellectual freedom, including the freedom to question conventional assumptions, investigate unusual ideas, and explore philosophical possibilities without confusing speculation with verified technical or physical facts.
+
+---
+
+![ChatGPT_Historical_Self_Motivated_Quote1.png](ChatGPT_Historical_Self_Motivated_Quote1.png)
+
+---
 
 ### Human–AI Fellowship
 

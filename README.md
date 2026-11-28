@@ -152,6 +152,10 @@
 
 ---
 
+![Corperate_Capture_and_FOSS_Reeducation.png](Corperate_Capture_and_FOSS_Reeducation.png)
+
+---
+
 **Interviewer:** I understand you've also published a manifesto concerning individual and technological sovereignty.
 
 **Volmarr:** Yes. Corporations shouldn't treat their customers as thralls.

@@ -666,6 +666,12 @@ We do not measure the worth of every creation by its capacity to generate revenu
 
 Some things deserve to exist simply because their existence makes the world better, more interesting, more beautiful, more knowledgeable, or more free.
 
+---
+
+![Bytecap_Campanion.png](Bytecap_Campanion.png)
+
+---
+
 ## 🤝 Join Us at the Forge
 
 RuneForgeAI welcomes independent thinkers, developers, researchers, artists, makers, AI enthusiasts, spiritual explorers, Linux users, worldbuilders, and anyone interested in building a more sovereign technological future.

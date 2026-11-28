@@ -644,6 +644,12 @@ Yggdrasil is not a single mandatory platform, centralized service, or finished p
 
 **We are not seeking to replace corporate monopolies with a RuneForgeAI monopoly. We seek to make technological monopolies unnecessary.**
 
+---
+
+![Odin_for_Pres.png](Odin_for_Pres.png)
+
+---
+
 ## 📖 Knowledge Belongs in the Commons
 
 RuneForgeAI believes that knowledge becomes more valuable through circulation, examination, application, and improvement.

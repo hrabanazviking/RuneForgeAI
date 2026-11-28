@@ -327,6 +327,12 @@ Our longships are computers. Our workshops are repositories. Our runes are the l
 
 The Cyber-Viking does not reject technology. The Cyber-Viking refuses to surrender sovereignty to those who control it.
 
+---
+
+![Go_Solar_Punk1.png](Go_Solar_Punk1.png)
+
+---
+
 ### Solarpunk and Sacred Ecology
 
 Our vision is also influenced by [Solarpunk philosophy](https://github.com/hrabanazviking/Solar-Punk), which imagines a technologically advanced civilization harmoniously integrated with nature, decentralized infrastructure, local communities, and sustainable living.

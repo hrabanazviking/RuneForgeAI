@@ -227,6 +227,10 @@ flowchart TD
 
 ---
 
+![why_I_hate_docker.png](why_I_hate_docker.png)
+
+---
+
 ![RuneForgeAI_Logo_Picture_Version-Nov-27-2026.png](RuneForgeAI_Logo_Picture_Version-Nov-27-2026.png)
 
 ---

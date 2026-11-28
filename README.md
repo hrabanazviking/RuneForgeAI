@@ -118,6 +118,10 @@
 
 ---
 
+![file_00000000aab4822fbb433c9648e004aa.png](file_00000000aab4822fbb433c9648e004aa.png)
+
+---
+
 **Interviewer:** What is your organization's approach to intellectual property?
 
 **Volmarr:** I release a lot of it as open source so other people can use it, learn from it, and build upon it.

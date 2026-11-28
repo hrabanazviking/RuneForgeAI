@@ -1,4 +1,4 @@
-# RuneFoegeAI: The Accidental AI Empire
+# RuneForgeAI: The Accidental AI Empire
 
 ### An entirely hypothetical interview with the founder of RuneForgeAI
 

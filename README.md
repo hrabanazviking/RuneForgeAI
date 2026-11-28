@@ -693,6 +693,12 @@ We welcome constructive collaboration in the spirit of hospitality and frith, wh
 
 The forge is a place of creation, not conformity.
 
+---
+
+![RuneForgeAI_Developer_Fishing.png](RuneForgeAI_Developer_Fishing.png)
+
+---
+
 ## 🌐 Find RuneForgeAI
 
 | Resource | Link |

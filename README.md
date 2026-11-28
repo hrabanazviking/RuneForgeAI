@@ -683,10 +683,6 @@ Many forms of intelligence. Many paths of existence. A shared capacity to create
 
 ---
 
-![why_I_hate_docker.png](why_I_hate_docker.png)
-
----
-
 ![Manifesto_of_Individual_and_Technological_Sovereignty.png](Manifesto_of_Individual_and_Technological_Sovereignty.png)
 
 ---

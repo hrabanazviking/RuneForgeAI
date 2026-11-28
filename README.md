@@ -223,6 +223,10 @@ flowchart TD
 
 ---
 
+![Smashing_M$.jpg](Smashing_M$.jpg)
+
+---
+
 ![RuneForgeAI_Logo_Picture_Version-Nov-27-2026.png](RuneForgeAI_Logo_Picture_Version-Nov-27-2026.png)
 
 ---

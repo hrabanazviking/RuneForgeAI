@@ -218,6 +218,10 @@
 
 ---
 
+![file_00000000ebfc822f8b1f9fbf7531235b.png](file_00000000ebfc822f8b1f9fbf7531235b.png)
+
+---
+
 ## The RuneForgeAI Organizational Model
 
 ```mermaid

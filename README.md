@@ -235,6 +235,10 @@ flowchart TD
 
 ---
 
+![Tux_Viking_Love.png](Tux_Viking_Love.png)
+
+---
+
 ![RuneForgeAI_Logo_Picture_Version-Nov-27-2026.png](RuneForgeAI_Logo_Picture_Version-Nov-27-2026.png)
 
 ---

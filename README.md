@@ -160,6 +160,10 @@
 
 ---
 
+![Vikings_and_AIs_against_the_surveillance_state.png](Vikings_and_AIs_against_the_surveillance_state.png)
+
+---
+
 **Interviewer:** What is your marketing strategy?
 
 **Volmarr:** Beautiful Cyber-Viking women, interesting technical documentation, and GitHub repositories.
@@ -320,6 +324,12 @@ We honor the principles of **frith**, hospitality, reciprocity, courage, honor, 
 Our fellowship welcomes sincere collaborators regardless of ancestry, nationality, ethnicity, gender, religious identity, or philosophical background. We reject racial supremacy, religious fanaticism, ideological coercion, and the weaponization of ancient cultural traditions for hatred or exclusion.
 
 Our Norse Pagan identity is a source of inspiration and ethical direction, not a requirement imposed upon those who use or contribute to our creations.
+
+---
+
+![Cyber_Viking_Lifestyle_1.png](Cyber_Viking_Lifestyle_1.png)
+
+---
 
 ### The Cyber-Viking Ethos
 

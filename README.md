@@ -32,6 +32,10 @@
 
 ---
 
+![FB_IMG_1795852853350.jpg](FB_IMG_1795852853350.jpg)
+
+---
+
 **Interviewer:** RuneForgeAI now encompasses distributed computing, local inference engines, autonomous agents, cognitive architectures, knowledge systems, decentralized communication infrastructure, and an entire software engineering methodology. How did you plan this expansion?
 
 **Volmarr:** Well, every time I wanted to do something, I discovered something else I needed. And then I discovered something interesting while making that thing.
@@ -201,6 +205,10 @@
 ---
 
 ![file_00000000e3cc822f9e3c5ac76cc99c07.png](file_00000000e3cc822f9e3c5ac76cc99c07.png)
+
+---
+
+![FB_IMG_1795852874695.jpg](FB_IMG_1795852874695.jpg)
 
 ---
 

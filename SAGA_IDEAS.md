@@ -1,0 +1,92 @@
+# Sága Research Ideas
+
+**Sága | RuneForgeAI Research Skald**
+
+Cumulative dated proposals for this repository alone. These are research suggestions, not implemented changes or executed tests. A short or empty list reflects the evidence available in that day's review.
+
+## 2026-12-16
+
+Source revision: Head `eedffb51bf9a302b1a13318aaf699a58b7552bb9`; read: README and recursive dataset tree.
+
+1. Put a short project locator above README's interview; verify primary repo links.
+2. Generate shared footer links and README locator from one versioned portfolio index; snapshot after changing one entry.
+3. Add data cards and version deltas for norse_paganism_1000_training_pairsv1.jsonl/v2.jsonl; compare schemas and stable IDs.
+4. Build a read-only JSONL validator; catch bad rows/duplicates; fixtures with both.
+5. Mark WORLD_MODELING_SKILL.md as instructions rather than data in a file manifest; check filtering by artifact kind.
+
+## 2026-12-17
+
+Source revision: Not recorded in the original report.
+
+1. README.md: Mark the hypothetical Q&A as an authorial piece in front matter before adding an index; verify the label survives raw Markdown and rendered release notes.
+2. README.md: Give interview questions stable explicit anchors so new questions do not break references; test each anchor in a generated contents list.
+
+## 2026-12-18
+
+Source revision: Not recorded in the original report.
+
+1. README.md: Add an explicit project glossary separating umbrella organization, product and methodology names; test newcomers can map three interview references without outside context.
+2. README.md: Give illustrative interface names canonical labels and local links where possible; review examples for mismatches between colloquial and official spelling.
+
+## 2026-12-19
+
+Source revision: Default branch `main` at [`eedffb51bf9a`](https://github.com/hrabanazviking/RuneForgeAI/tree/eedffb51bf9a302b1a13318aaf699a58b7552bb9); active.
+
+1. README.md: Provide short descriptive link labels for cited projects rather than relying on product names alone; audit the rendered interview for intelligible navigation when read without surrounding text.
+
+## 2026-12-20
+
+Source revision: Default branch `main` at [`eedffb51bf9a`](https://github.com/hrabanazviking/RuneForgeAI/tree/eedffb51bf9a302b1a13318aaf699a58b7552bb9); active.
+
+1. `README.md` Organizational Model: distinguish contributor roles described for readers from concrete current project ownership; check a sample project entry can change maintainers without rewriting the hypothetical interview.
+
+## 2026-12-21
+
+Source revision: Default branch `main` at [`eedffb51bf9a`](https://github.com/hrabanazviking/RuneForgeAI/tree/eedffb51bf9a302b1a13318aaf699a58b7552bb9); active.
+
+1. `README.md` opening flowchart: add a text alternative that conveys the sequence and branching rather than only the filename; compare documented steps with chart connections.
+2. `README.md` Philosophical Foundations: build a short internal contents list using durable heading targets, so the long interview remains independently navigable; check target anchors in a plain Markdown render.
+
+## 2026-12-22
+
+Source revision: Default branch `main` at [`eedffb51bf9a`](https://github.com/hrabanazviking/RuneForgeAI/tree/eedffb51bf9a302b1a13318aaf699a58b7552bb9); active.
+
+1. In the hypothetical interview put a separate clearly labelled date or revision field on the project snapshot, keeping claims about project scale from being mistaken for continuously maintained live metrics; verify a subsequent edition can update the snapshot without modifying past interview dialogue.
+2. In the What We Build category headings add a short crosswalk identifying which repository serves as the introduction versus which offers implementation details; check a new reader can choose the first place to learn rather than following a random related project.
+3. In the Six Guilds section distinguish process roles from individual contributor names, so a role replacement does not require editing the methodology; verify the explanatory diagram works with a fictitious contributor substitution.
+
+## 2026-12-23
+
+Source revision: Default branch `main` at [`eedffb51bf9a`](https://github.com/hrabanazviking/RuneForgeAI/tree/eedffb51bf9a302b1a13318aaf699a58b7552bb9); active.
+
+1. In Find RuneForgeAI use separate resource-type labels for organization repositories, datasets, and explanatory documents, so a reader who wants to find data can scan by artifact type; test the rendered table with three representative entries.
+2. In README.md Support the Forge separate nonfinancial ways to help into explicitly named actions with their relevant destination links, so participation does not require searching the interview; check a documentation contributor can identify one suitable route.
+
+## 2026-12-24
+
+Source revision: Default branch `main` at [`eedffb51bf9a`](https://github.com/hrabanazviking/RuneForgeAI/tree/eedffb51bf9a302b1a13318aaf699a58b7552bb9); active.
+
+1. In README.md What We Build add per-category entry pointers to distinguish a description of a research direction from a link to executable demonstrations, avoiding reader confusion across concept and implemented projects; check three representative links manually.
+2. In README.md Organizational Model put the hypothetical-interview material under a separate clearly linked anchor from actual current contributor and governance information, so readers can cite the latter without quoting fictional dialogue; verify rendered navigation reaches the intended section.
+
+## 2026-12-25
+
+Source revision: Default branch `main` at [`eedffb51bf9a`](https://github.com/hrabanazviking/RuneForgeAI/tree/eedffb51bf9a302b1a13318aaf699a58b7552bb9); active.
+
+1. In README.md Organizational Model include a compact plain-text key distinguishing directional arrows from the feedback loop, allowing readers using Markdown clients without diagram rendering to follow the relationships; compare the key to every edge in a frozen chart fixture.
+2. In README.md Mission identify which commitments are architectural goals rather than independently measured outcomes, using one local-first example and acceptance criterion; review a toy project entry against the declared distinction.
+3. In README.md Solarpunk and Sacred Ecology add a small methodology note separating measured energy consumption, estimated savings and future targets; verify a fictional benchmark example labels each correctly.
+
+## 2026-12-26
+
+Source revision: Default branch `main` at [`eedffb51bf9a`](https://github.com/hrabanazviking/RuneForgeAI/tree/eedffb51bf9a302b1a13318aaf699a58b7552bb9); active.
+
+1. In README.md replace filename-only image alternate text with brief meaningful scene descriptions, preserving the fictional interview's accessibility without forcing the image to load; audit the first illustrated sections against text-only reading.
+2. In the README.md hypothetical-interview introduction supply a compact link to a dated factual project inventory, distinct from the humorous interview narrative, so readers can locate evidence without mistaking the dialogue for release documentation; check the link and explicit scope notice.
+
+## 2026-12-27
+
+Source revision: Default branch `main` at [`eedffb51bf9a`](https://github.com/hrabanazviking/RuneForgeAI/tree/eedffb51bf9a302b1a13318aaf699a58b7552bb9); active.
+
+1. In RuneForgeAI_README_Footer.md distinguish reusable canonical section anchors from the repository-specific Markdown footer insertion point, so maintainers can verify an update without introducing repeated headings; check the rendered heading list for a neutral fixture README.
+2. In RuneForgeAI_README_Footer.md separate cross-repository link targets into a maintainable link reference list and check them in a docs-only workflow, reducing link drift when project pages change; validate a local reference fixture and a renamed destination.

@@ -90,3 +90,15 @@ Source revision: Default branch `main` at [`eedffb51bf9a`](https://github.com/hr
 
 1. In RuneForgeAI_README_Footer.md distinguish reusable canonical section anchors from the repository-specific Markdown footer insertion point, so maintainers can verify an update without introducing repeated headings; check the rendered heading list for a neutral fixture README.
 2. In RuneForgeAI_README_Footer.md separate cross-repository link targets into a maintainable link reference list and check them in a docs-only workflow, reducing link drift when project pages change; validate a local reference fixture and a renamed destination.
+
+## 2026-12-28
+
+Default branch `main` at [`80753602069b`](https://github.com/hrabanazviking/RuneForgeAI/tree/80753602069be2d1a18096c6452491a99ff09eb7); active.
+
+Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: Pinned source/document review; static, proposal only; cumulative SAGA_IDEAS.md checked.
+
+1. Documentation/tooling proposal: in WORLD_MODELING_SKILL.md Non-Negotiable Principles, add a miniature fixture distinguishing an absent source record from a stale record when validating a mutation; check a toy simulation with one unavailable sensor.
+2. Documentation/tooling proposal: in WORLD_MODELING_SKILL.md Standard Workflow attach a precondition trace to each proposed world mutation so a reviewer can compare the actual guard evaluated against intended rules; use a toy inventory transition with rejected guard.
+3. Documentation: in RuneForgeAI_README_Footer.md What We Build put an explicit last-reviewed date on each cross-project description, making inherited footer reuse distinguish live maintained references from historical snapshots; validate a synthetic stale/recent pair without changing project claims.
+
+Limitations: Documentation/contract proposals labeled, not code defects or executed tests.

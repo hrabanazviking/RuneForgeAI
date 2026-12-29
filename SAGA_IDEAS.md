@@ -102,3 +102,17 @@ Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: Pinned source
 3. Documentation: in RuneForgeAI_README_Footer.md What We Build put an explicit last-reviewed date on each cross-project description, making inherited footer reuse distinguish live maintained references from historical snapshots; validate a synthetic stale/recent pair without changing project claims.
 
 Limitations: Documentation/contract proposals labeled, not code defects or executed tests.
+
+## 2026-12-29
+
+Default branch `main` at [`d501626a6453`](https://github.com/hrabanazviking/RuneForgeAI/tree/d501626a645328301ec0f3722c539afdb949c934); active.
+
+Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: Design/tooling: WORLD_MODELING_SKILL.md; cumulative SAGA_IDEAS.md checked.
+
+1. Documentation/tooling: in WORLD_MODELING_SKILL.md Persistence Discipline add a distinction between unknown schema version and an explicitly supported older schema version, so a migration test cannot silently downgrade a future save; check fictional version fixtures.
+2. Documentation/tooling: in Event and Consequence Discipline specify a dedup identity for delayed consequences separately from originating events, preventing duplicate application after replay; test a toy event with one scheduled consequence.
+3. Documentation/tooling: in Time Modeling Discipline add explicit tests for equal logical timestamps ordered by stable sequence rather than wall-clock order; compare a synthetic concurrent event pair.
+4. Documentation/tooling: in Recommended Deliverables add a revision-bound compatibility record showing whether prior saved worlds require migration or preserved read support; check two fictional compatibility receipts.
+5. Documentation/tooling: in Documentation Requirements include a small machine-readable ownership table alongside the example documentation list, checking no two modules declare authority over one toy state.
+
+Limitations: Static proposal-only inspection; no code executed, fewer than ten where warranted.

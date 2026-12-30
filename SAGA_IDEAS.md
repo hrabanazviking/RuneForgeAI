@@ -116,3 +116,23 @@ Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: Design/toolin
 5. Documentation/tooling: in Documentation Requirements include a small machine-readable ownership table alongside the example documentation list, checking no two modules declare authority over one toy state.
 
 Limitations: Static proposal-only inspection; no code executed, fewer than ten where warranted.
+
+
+## 2026-12-30
+
+Default branch `main` at [`f7f3d4047d92`](https://github.com/hrabanazviking/RuneForgeAI/tree/f7f3d4047d92a5dda6950218444871d7e56465b9); public, active.
+
+Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: Static sample: WORLD_MODELING_SKILL.md, RuneForgeAI_README_Footer.md; cumulative SAGA_IDEAS.md reviewed; no execution.
+
+1. **WORLD_MODELING_SKILL.md Testing Standards for World Modeling** — Define negative control for a mutation that changes only presentation and must leave canonical state identical.
+   - Payoff: Separate UI refactor from world-state edits.
+   - Check: Mock a label change and compare canonical snapshot.
+2. **WORLD_MODELING_SKILL.md Mandatory Questions Before Any World-State Edit** — Require a declared recovery boundary for failed multi-step updates.
+   - Payoff: Make partial changes reviewable.
+   - Check: Fixture error between two related fictional updates.
+3. **WORLD_MODELING_SKILL.md Event and Consequence Discipline** — Define origin versus derived event identifiers and prohibit circular derivation.
+   - Payoff: Preserve event causality.
+   - Check: Validate a synthetic two-event causal loop.
+
+Coverage note: 3 substantive proposals supported by this sampled scope; no padding or runtime proof.
+

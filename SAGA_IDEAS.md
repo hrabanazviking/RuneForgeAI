@@ -136,3 +136,22 @@ Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: Static sample
 
 Coverage note: 3 substantive proposals supported by this sampled scope; no padding or runtime proof.
 
+
+
+## 2026-12-31
+
+Default branch `main` at [`a7ec3cae89d2`](https://github.com/hrabanazviking/RuneForgeAI/tree/a7ec3cae89d2ecf1ce923db410a2146e4f73bb68); public, active.
+
+Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: bounded pinned-source sample and cumulative idea-ledger comparison. No execution.
+
+1. **WORLD_MODELING_SKILL.md Persistence Discipline** — Add a test template for distinguishing successful persistence from snapshot generation.
+   - Payoff: Supports evidence of a real saved transition.
+   - Check: Compare mock event receipt and save failure.
+2. **WORLD_MODELING_SKILL.md Derived State Should Be Derived** — Add an explicit dependency invalidation example with a mutable resource quantity.
+   - Payoff: Improves correct cache invalidation reasoning.
+   - Check: Test synthetic inventory change invalidates carrying weight.
+3. **RuneForgeAI_README_Footer.md What We Build** — Add machine-readable category-to-project link manifest as a generated companion rather than rewriting prose.
+   - Payoff: Improves ecosystem navigation across implementations.
+   - Check: Validate all listed repository link labels against the manifest.
+
+Coverage note: 3 qualifying public proposals; bounded sample, no code changes or tests executed.

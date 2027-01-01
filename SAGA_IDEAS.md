@@ -155,3 +155,22 @@ Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: bounded pinne
    - Check: Validate all listed repository link labels against the manifest.
 
 Coverage note: 3 qualifying public proposals; bounded sample, no code changes or tests executed.
+
+
+## 2027-01-01
+
+Default branch `main` at [`cef1f9c819a6`](https://github.com/hrabanazviking/RuneForgeAI/tree/cef1f9c819a65f8381de46982771b7542c0cb14e); public, active.
+
+Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: bounded pinned-source sample and cumulative idea-ledger comparison. No execution.
+
+1. **WORLD_MODELING_SKILL.md Causality Matters** — Design: correction receipt: Add an example superseding a mistaken observation without deleting its original event or granting execution permission.
+   - Payoff: Preserves history and epistemic correction.
+   - Check: Mock corrected observation while unchanged action mandate..
+2. **WORLD_MODELING_SKILL.md Time Must Be Real** — Design: equal time ordering: Distinguish simulation timestamp from stable sequence identity for simultaneous state transitions.
+   - Payoff: Replay remains deterministic.
+   - Check: Two toy events at same logical time with different sequence..
+3. **WORLD_MODELING_SKILL.md Mutation Must Be Disciplined** — Design: optimistic version check: Add toy stale-writer scenario with precondition version and explicit conflict result.
+   - Payoff: Avoids last-writer-wins state loss.
+   - Check: Two fictional proposed updates from same base..
+
+Coverage note: 3 qualifying public proposals; bounded sample, no code changes or tests executed.
